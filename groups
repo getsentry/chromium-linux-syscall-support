@@ -1,5 +1,6 @@
 # UUID                          	Group Name
 #
-cria:project-chromium-committers	cria/project-chromium-committers
-global:Anonymous-Users          	Anonymous Public Users
-global:Registered-Users         	Logged-in Public Users
+cria:project-chromium-committers     	cria/project-chromium-committers
+cria:project-chromium-submit-access  	cria/project-chromium-submit-access
+global:Anonymous-Users               	Anonymous Public Users
+global:Registered-Users              	Logged-in Public Users
