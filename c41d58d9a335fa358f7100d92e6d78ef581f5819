@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61b030e0_83b5780b",
+        "filename": "project.config",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2025-03-06T01:21:21Z",
+      "side": 1,
+      "message": "revert this one",
+      "revId": "c41d58d9a335fa358f7100d92e6d78ef581f5819",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
