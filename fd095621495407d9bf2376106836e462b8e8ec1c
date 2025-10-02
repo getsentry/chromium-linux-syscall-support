@@ -16,6 +16,24 @@
       "message": "Nit: AFAIK we don\u0027t use \"Signed-off-by\", so you could drop this line.",
       "revId": "fd095621495407d9bf2376106836e462b8e8ec1c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbfabe1c_b7c8418f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1367984
+      },
+      "writtenOn": "2025-10-02T17:55:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93c8081b_c239ecbc",
+      "revId": "fd095621495407d9bf2376106836e462b8e8ec1c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
