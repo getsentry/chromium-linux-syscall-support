@@ -88,6 +88,24 @@
       "parentUuid": "2481cdea_2e28ca90",
       "revId": "a26d271a37b0b11a651d3fd6e9c3695c7b715cc6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a18e4e10_193bf0f9",
+        "filename": "linux_syscall_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 5365,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-10-02T03:47:13Z",
+      "side": 1,
+      "message": "every CL has a Change-Id.  if it isn\u0027t in the commit message, then Gerrit generates one for you.  you can find the one it generated for you in the UI.\n\nthis CL is using Ib34f802b290401cbd7ea5dd31c32bfc8a7caab17.\n\nwe can change this particular project\u0027s settings to disallow people from uploading CLs without a Change-Id if we wanted.",
+      "parentUuid": "16eb4590_54b49f71",
+      "revId": "a26d271a37b0b11a651d3fd6e9c3695c7b715cc6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
