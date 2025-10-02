@@ -124,6 +124,24 @@
       "parentUuid": "a18e4e10_193bf0f9",
       "revId": "a26d271a37b0b11a651d3fd6e9c3695c7b715cc6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cca1cd2_4ecc2253",
+        "filename": "linux_syscall_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 5365,
+      "author": {
+        "id": 1367984
+      },
+      "writtenOn": "2025-10-02T17:40:20Z",
+      "side": 1,
+      "message": "Thank folks, fixed.",
+      "parentUuid": "1e7f3533_95703693",
+      "revId": "a26d271a37b0b11a651d3fd6e9c3695c7b715cc6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
