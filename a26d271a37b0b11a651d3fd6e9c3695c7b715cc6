@@ -70,6 +70,24 @@
       "parentUuid": "37d54980_f0e1680e",
       "revId": "a26d271a37b0b11a651d3fd6e9c3695c7b715cc6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16eb4590_54b49f71",
+        "filename": "linux_syscall_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 5365,
+      "author": {
+        "id": 1000264
+      },
+      "writtenOn": "2025-10-02T03:41:39Z",
+      "side": 1,
+      "message": "Hmm, I didn\u0027t know it\u0027s possible to upload changes to Gerrit without a Change-Id field!  I don\u0027t know what consequence it would have to land it without one.\n\nI see the new CL doesn\u0027t have a Change-Id field either.\n\nCould you possibly re-upload this with a Change-Id field?\n\nSome relevant docs:  \nhttps://gerrit-review.googlesource.com/Documentation/user-upload.html  \nhttps://gerrit-review.googlesource.com/Documentation/user-changeid.html  \nhttps://gerrit-review.googlesource.com/Documentation/cmd-hook-commit-msg.html",
+      "parentUuid": "2481cdea_2e28ca90",
+      "revId": "a26d271a37b0b11a651d3fd6e9c3695c7b715cc6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
